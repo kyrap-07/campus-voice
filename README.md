@@ -32,13 +32,13 @@ npm install
 npm run dev
 ```
 
-## Build (for GitHub Pages)
+## Deploy to GitHub Pages (always opens)
 ```bash
 cd projects/campus-voice/web
 npm install
 npm run build
 ```
-The production output is `web/dist/`. Deploy that folder to GitHub Pages (or put `web/` in a static site host).
+The build outputs to `docs/` at the repo root. On GitHub, go to **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main`, Folder: `/docs` → Save**. No Actions artifacts, no backend, no sleeping app.
 
 ## Project structure
 ```text
